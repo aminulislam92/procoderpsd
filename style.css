@@ -240,6 +240,7 @@ Dropdwon style CSS
 #main_menu ul ul li{
     display: block;
     margin: 0;
+    border-bottom: 1px solid #a8a6a6;
 }
 #main_menu ul ul li a{
     text-transform: capitalize;
@@ -262,6 +263,7 @@ Dropdwon style CSS
     color: #fff;
 }
 #main_menu ul ul ul{
+    background: #FD8302;
     left: 180px;
     top: 0px;
 }

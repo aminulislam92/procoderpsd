@@ -1,0 +1,267 @@
+/* ============== */
+/* common css */
+/* ============== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    line-height: 1.5;
+    color: #666;
+}
+.container{
+    width: 960%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+/* ============== */
+/* Top header css */
+/* ============== */
+#top_header_area{
+    background: #EB4335;
+    width: 100%;
+}
+.inner_top_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+.mini_menu{
+    width: 70%;
+}
+.mini_menu ul{
+    text-align: left;
+    font-size: 0;
+}
+.mini_menu ul li{
+    display: inline-block;
+    position: relative;
+}
+.mini_menu ul li::after{
+    background: #fff;
+    content: "";
+    width: 1px;
+    height: 23px;
+    top: 0px;
+    position: absolute;
+}
+.mini_menu ul li:last-child::after{
+    display: none;
+}
+.mini_menu ul li a{
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 14px;
+    text-decoration: none;
+    padding: 0 20px;
+    border-radius: 4px;
+}
+.mini_menu ul li:first-child a{
+    padding-left: 0;
+}
+.mini_menu ul li:last-child a{
+    padding-right: 0;
+}
+/* .mini_menu ul li a:hover{
+    color: #EB4335;
+    background: #fff;
+    transition: .3s ease;
+} */
+
+.search_aria{
+    width: 30%;
+    max-width: 212px;
+}
+.search_aria form{
+    background: #fff;
+    width: 100%;
+    border-radius: 25px;
+    padding: 3%;
+    display: flex;
+    align-items: center;
+    text-align: right;
+}
+.search_aria input{
+    width: 83%;
+    border: none;
+    outline: none;
+    padding: 1%;
+}
+.search_aria input[type="submit"]{
+    width: 15%;
+    background: url(img/search.png) no-repeat right;
+}
+/* ==============
+Main Header CSS
+==================*/
+#main_header_area{
+    width: 100%;
+    clear: both;
+}
+.inner_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 40px 0;
+}
+.logo_area{
+    width: 240px;
+}
+.logo_area img{
+    display: flex;
+    align-items: end;
+}
+
+.social_area{
+    width: 600px;
+    width: 100%;
+}
+.social_area ul{
+    list-style: none;
+    text-align: right;
+
+} 
+.social_area ul li{
+    display: inline-block;
+    margin-left: 15px;
+}
+.social_area ul li a{
+    display: flex;
+    text-decoration: none;
+}
+.social_area ul li a i{
+    background: #333;
+    border-radius: 50%;
+    padding: 8px;
+    width: 35px;
+    height: 33px;
+    color: #fff;
+    text-align: center;
+}
+.social_area ul li a:hover i.fa-linkedin-in{
+    background: #0075B4;
+    transition: .3s ease;
+}
+.social_area ul li a:hover i.fa-twitter{
+    background: #55ACEF;
+    transition: .3s ease;
+}
+.social_area ul li a:hover i.fa-pinterest-p{
+    background: #BD2027;
+    transition: .3s ease;
+}
+.social_area ul li a:hover i.fa-google-plus-g{
+    background: #DC502F;
+    transition: .3s ease;
+}
+.social_area ul li a:hover i.fa-rss{
+    background: #FD8302;
+    transition: .3s ease;
+}
+/* ==============
+Main nav menu CSS
+==================*/
+#main_menu{
+    width: 100%;
+    clear: both;
+}
+.inner_menu{
+    background: #333333;
+    min-height: 33px;
+    position: relative;
+    padding: 15px 0;
+    border-radius: 5px;
+    z-index: 1;
+}
+.inner_menu::after{
+    position: absolute;
+    background: #2b2b2b;
+    content: "";
+    width: 100%;
+    height: 50%;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+#main_menu ul{
+    list-style: none;
+    text-align: center;
+}
+#main_menu ul li{
+    display: inline-block;
+    margin: 0 5px;
+    position: relative;
+}
+#main_menu ul li a{
+    text-decoration: none;
+    color: #fff;
+    display: block;
+    padding: 5px;
+    text-transform: uppercase;
+}
+#main_menu ul li a:hover{
+    color: #EB4335;
+    transition: all .3s ease;
+}
+#main_menu ul li:hover a{
+    color: #EB4335;
+    transition: all .3s ease;
+}
+#main_menu ul li:hover ul li a{
+    color: #fff;
+}
+/* ==============
+Dropdwon style CSS
+==================*/
+#main_menu ul ul{
+    position: absolute;
+    background: #EB4335;
+    width: 180px;
+    left: -99999px;
+    top: 33px;
+}
+#main_menu ul li:hover ul{
+    left: 0;
+}
+#main_menu ul li:hover ul ul{
+    left: -99999px;
+}
+#main_menu ul li:hover ul li:hover ul{
+    left: 180px;
+}
+#main_menu ul ul li{
+    display: block;
+    margin: 0;
+}
+#main_menu ul ul li a{
+    text-transform: capitalize;
+}
+#main_menu ul ul li a:hover{
+    background: #333333;
+    color: #fff;
+
+}
+#main_menu ul ul li:hover a{
+    background: #333333;
+    color: #fff;
+}
+#main_menu ul ul li:hover ul li a{
+    background: none;
+    color: #fff;
+}
+#main_menu ul ul li ul li a:hover{
+    background: #333333;
+    color: #fff;
+}
+#main_menu ul ul ul{
+    left: 180px;
+    top: 0px;
+}
